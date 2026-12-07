@@ -1,30 +1,36 @@
 {
-  "apiAdi": "OzCook Türkçe Tarif API",
-  "versiyon": "1.0.0",
-  "toplamTarif": 3348,
-  "guncellenmeTarihi": "2026-12-07T20:51:09.203Z",
+  "apiAdi": "OzCook Türkçe Tarif API (TheMealDB TR + Türk Klasikleri)",
+  "versiyon": "2.0.0",
+  "toplamTarif": 805,
+  "gorselliTarif": 805,
+  "videoluTarif": 597,
+  "guncellenmeTarihi": "2026-12-07T21:02:42.794Z",
   "kategoriler": {
-    "Kahvaltılık": 296,
-    "Tatlı": 841,
-    "Çorba": 297,
-    "Ana Yemek": 1111,
-    "Atıştırmalık": 247,
-    "Pilav & Makarna": 40,
-    "Turşu & Sos": 17,
-    "Hamur İşi": 125,
-    "Salata & Meze": 338,
-    "İçecek": 36
+    "Ana Yemek": 42,
+    "Tatlı": 169,
+    "Kahvaltılık": 21,
+    "Salata & Meze": 1,
+    "Çorba": 1,
+    "Deniz Ürünleri": 84,
+    "Makarna": 12,
+    "Et Yemekleri": 157,
+    "Kuzu": 33,
+    "Başlangıç": 14,
+    "Yan Lezzet": 84,
+    "Tavuk": 80,
+    "Vejetaryen": 100,
+    "Vegan": 7
   },
   "pisirilisSekilleri": {
-    "Fırın": 1420,
-    "Ocak": 932,
-    "Tava": 683,
-    "Soğuk": 247,
-    "Izgara": 66
+    "Ocak": 173,
+    "Tava": 214,
+    "Fırın": 365,
+    "Izgara": 35,
+    "Soğuk": 18
   },
   "zorluklar": {
-    "Orta": 2260,
-    "Kolay": 1070,
-    "Zor": 18
+    "Orta": 261,
+    "Kolay": 386,
+    "Zor": 158
   }
 }

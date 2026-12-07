@@ -16,7 +16,12 @@ function loadEnvKey() {
   return '';
 }
 
-const MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
+const MODELS = [
+  'gemini-flash-latest',
+  'gemini-flash-lite-latest',
+  'gemini-3-flash-preview',
+  'gemini-3.1-flash-lite-preview',
+];
 
 async function generateTurkishRecipeWithAI(queryText, normalizeTrFn) {
   const apiKey = loadEnvKey();

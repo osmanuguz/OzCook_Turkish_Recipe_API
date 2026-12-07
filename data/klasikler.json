@@ -1,0 +1,375 @@
+[
+  {
+    "tarif_adi": "İmam Bayıldı",
+    "kategori": "ana yemek",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 20,
+    "pisirme_suresi_dk": 35,
+    "zorluk": "orta",
+    "pisirme_yontemi": ["ocak", "fırın"],
+    "malzemeler": [
+      { "isim": "patlıcan", "miktar": 4, "birim": "adet" },
+      { "isim": "kuru soğan", "miktar": 3, "birim": "adet" },
+      { "isim": "domates", "miktar": 3, "birim": "adet" },
+      { "isim": "yeşil biber", "miktar": 3, "birim": "adet" },
+      { "isim": "sarımsak", "miktar": 5, "birim": "diş" },
+      { "isim": "zeytinyağı", "miktar": 0.5, "birim": "su bardağı" },
+      { "isim": "maydanoz", "miktar": 0.5, "birim": "demet" },
+      { "isim": "toz şeker", "miktar": 1, "birim": "çay kaşığı" },
+      { "isim": "tuz", "miktar": 1, "birim": "tatlı kaşığı" }
+    ],
+    "yapilis_adimlari": [
+      "Patlıcanları alacalı soyup acısının çıkması için tuzlu suda 15 dakika bekletin, kurulayın.",
+      "Patlıcanları az zeytinyağında her tarafı yumuşayana kadar hafifçe kızartın veya fırınlayın.",
+      "Piyazlık doğranmış soğanları zeytinyağında pembeleşene kadar kavurun, doğranmış sarımsak ve yeşil biberleri ekleyin.",
+      "Kabuğu soyulup küp doğranmış domatesleri, tuzu ve şekeri ekleyip 10 dakika pişirin, ince kıyılmış maydanozu katın.",
+      "Patlıcanların ortasını boydan boya açıp harcı doldurun, tencereye dizip yarım çay bardağı sıcak suyla 20 dakika kısık ateşte pişirin.",
+      "Oda sıcaklığında dinlendirip ılık veya soğuk servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "Hatay Künefesi",
+    "kategori": "tatlı",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 15,
+    "pisirme_suresi_dk": 15,
+    "zorluk": "orta",
+    "pisirme_yontemi": ["tava", "ocak"],
+    "malzemeler": [
+      { "isim": "taze tel kadayıf", "miktar": 300, "birim": "gr" },
+      { "isim": "tuzsuz künefe peyniri", "miktar": 250, "birim": "gr" },
+      { "isim": "tereyağı", "miktar": 120, "birim": "gr" },
+      { "isim": "toz şeker", "miktar": 1.5, "birim": "su bardağı" },
+      { "isim": "su", "miktar": 1.5, "birim": "su bardağı" },
+      { "isim": "limon suyu", "miktar": 4, "birim": "damla" },
+      { "isim": "antep fıstığı", "miktar": 3, "birim": "yemek kaşığı" }
+    ],
+    "yapilis_adimlari": [
+      "Şerbet için su ve şekeri 10 dakika kaynatın, limon suyunu ekleyip soğumaya bırakın.",
+      "Tel kadayıfları ince ince didikleyip eritilmiş tereyağı ile iyice harmanlayın.",
+      "Künefe tepsisini tereyağı ile yağlayın, kadayıfın yarısını tabana bastırarak yayın.",
+      "Dilimlenmiş tuzsuz künefe peynirini kenarlardan 1 cm boşluk bırakarak yerleştirin.",
+      "Kalan kadayıfı üzerine kapatıp ağırlıkla iyice bastırın ve kısık ateşte çevirerek her iki yüzünü nar gibi kızartın.",
+      "Ocaktan alır almaz soğuk şerbeti gezdirin, toz Antep fıstığı serperek sıcak servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "Konya Etli Ekmek",
+    "kategori": "ana yemek",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 40,
+    "pisirme_suresi_dk": 15,
+    "zorluk": "orta",
+    "pisirme_yontemi": ["fırın"],
+    "malzemeler": [
+      { "isim": "un", "miktar": 4, "birim": "su bardağı" },
+      { "isim": "ılık su", "miktar": 1.5, "birim": "su bardağı" },
+      { "isim": "instant maya", "miktar": 1, "birim": "paket" },
+      { "isim": "dana kıyma", "miktar": 400, "birim": "gr" },
+      { "isim": "domates", "miktar": 3, "birim": "adet" },
+      { "isim": "yeşil biber", "miktar": 4, "birim": "adet" },
+      { "isim": "kuru soğan", "miktar": 2, "birim": "adet" },
+      { "isim": "tuz", "miktar": 1.5, "birim": "tatlı kaşığı" },
+      { "isim": "karabiber", "miktar": 1, "birim": "çay kaşığı" }
+    ],
+    "yapilis_adimlari": [
+      "Un, maya, tuz ve ılık su ile yumuşak bir hamur yoğurun ve 30 dakika mayalandırın.",
+      "İç harç için soğan, domates ve biberleri çok ince doğrayıp dana kıyma, tuz ve karabiberle iyice yoğurun.",
+      "Mayalanan hamuru 4 bezeye ayırıp uzun ve ince pide şeklinde açın.",
+      "Kıymalı harcı hamurların üzerine ince bir tabaka halinde yayın.",
+      "Önceden ısıtılmış 230 derece fırında kenarları kızarıp çıtırlaşana kadar 12-15 dakika pişirin."
+    ]
+  },
+  {
+    "tarif_adi": "Mersin Tantuni",
+    "kategori": "ana yemek",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 15,
+    "pisirme_suresi_dk": 20,
+    "zorluk": "kolay",
+    "pisirme_yontemi": ["tava", "ocak"],
+    "malzemeler": [
+      { "isim": "dana biftek", "miktar": 500, "birim": "gr" },
+      { "isim": "pamuk yağı veya sıvı yağ", "miktar": 4, "birim": "yemek kaşığı" },
+      { "isim": "kırmızı toz biber", "miktar": 2, "birim": "tatlı kaşığı" },
+      { "isim": "kuru soğan", "miktar": 2, "birim": "adet" },
+      { "isim": "domates", "miktar": 2, "birim": "adet" },
+      { "isim": "maydanoz", "miktar": 0.5, "birim": "demet" },
+      { "isim": "sumak", "miktar": 1, "birim": "tatlı kaşığı" },
+      { "isim": "lavaş ekmeği", "miktar": 4, "birim": "adet" },
+      { "isim": "tuz", "miktar": 1, "birim": "tatlı kaşığı" }
+    ],
+    "yapilis_adimlari": [
+      "Dana etini çok küçük küpler halinde doğrayıp az suyla yumuşayana kadar haşlayın.",
+      "Geniş sac veya tavada yağı kızdırın, haşlanmış etleri ekleyip yüksek ateşte kavurun.",
+      "Kırmızı toz biber, tuz ve yarım çay bardağı sıcak su ekleyerek etin sulu kalmasını sağlayın.",
+      "Lavaşları tavadaki baharatlı yağa hafifçe bastırıp ısıtın.",
+      "İçine et, sumaklı soğan, doğranmış domates ve maydanoz koyup dürüm yapın, limonla servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "Ev Usulü İzmir Kokoreç",
+    "kategori": "ana yemek",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 15,
+    "pisirme_suresi_dk": 20,
+    "zorluk": "kolay",
+    "pisirme_yontemi": ["tava", "ocak"],
+    "malzemeler": [
+      { "isim": "pişmiş dilimlenmiş kuzu kokoreç", "miktar": 500, "birim": "gr" },
+      { "isim": "domates", "miktar": 2, "birim": "adet" },
+      { "isim": "yeşil biber", "miktar": 3, "birim": "adet" },
+      { "isim": "kekik", "miktar": 2, "birim": "tatlı kaşığı" },
+      { "isim": "kimyon", "miktar": 1, "birim": "tatlı kaşığı" },
+      { "isim": "pul biber", "miktar": 1, "birim": "tatlı kaşığı" },
+      { "isim": "tereyağı", "miktar": 1, "birim": "yemek kaşığı" },
+      { "isim": "ekmek", "miktar": 2, "birim": "adet" }
+    ],
+    "yapilis_adimlari": [
+      "Kuzu kokoreci iri veya ince tercihinize göre bıçakla kıyın.",
+      "Kızgın döküm tavada tereyağı ile birlikte yüksek ateşte çıtırlaşana kadar kavurun.",
+      "İnce doğranmış yeşil biber ve küp doğranmış domatesleri ekleyip 3-4 dakika soteleyin.",
+      "Bol kekik, kimyon, pul biber ve tuz ekleyip karıştırın.",
+      "Tavada yağladığınız yarım ekmeklerin arasına doldurup sıcak servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "Erzurum Cağ Kebabı",
+    "kategori": "ana yemek",
+    "porsiyon": 6,
+    "hazirlik_suresi_dk": 30,
+    "pisirme_suresi_dk": 35,
+    "zorluk": "orta",
+    "pisirme_yontemi": ["ızgara", "fırın"],
+    "malzemeler": [
+      { "isim": "kuzu but eti", "miktar": 1, "birim": "kg" },
+      { "isim": "yoğurt", "miktar": 3, "birim": "yemek kaşığı" },
+      { "isim": "kuru soğan", "miktar": 2, "birim": "adet" },
+      { "isim": "karabiber", "miktar": 1, "birim": "tatlı kaşığı" },
+      { "isim": "tuz", "miktar": 1.5, "birim": "tatlı kaşığı" },
+      { "isim": "lavaş", "miktar": 6, "birim": "adet" }
+    ],
+    "yapilis_adimlari": [
+      "Kuzu etlerini ince yapraklar halinde dilimleyin.",
+      "Rendelenmiş soğan suyu, yoğurt, karabiber ve tuzla etleri harmanlayıp buzdolabında en az 6 saat marine edin.",
+      "Etleri şişlere sıkıca dizip kızgın ızgarada veya yüksek ısılı fırında her tarafı kızarana kadar pişirin.",
+      "Lavaş, közlenmiş biber, domates ve sumaklı soğanla sıcak servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "Ali Nazik Kebabı",
+    "kategori": "ana yemek",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 20,
+    "pisirme_suresi_dk": 25,
+    "zorluk": "orta",
+    "pisirme_yontemi": ["ocak", "tava"],
+    "malzemeler": [
+      { "isim": "patlıcan", "miktar": 4, "birim": "adet" },
+      { "isim": "süzme yoğurt", "miktar": 1.5, "birim": "su bardağı" },
+      { "isim": "sarımsak", "miktar": 2, "birim": "diş" },
+      { "isim": "kuzu veya dana kuşbaşı", "miktar": 400, "birim": "gr" },
+      { "isim": "tereyağı", "miktar": 2, "birim": "yemek kaşığı" },
+      { "isim": "domates salçası", "miktar": 1, "birim": "tatlı kaşığı" },
+      { "isim": "kırmızı toz biber", "miktar": 1, "birim": "tatlı kaşığı" },
+      { "isim": "tuz", "miktar": 1, "birim": "tatlı kaşığı" }
+    ],
+    "yapilis_adimlari": [
+      "Patlıcanları közleyip kabuklarını soyun ve bıçakla ince ince kıyın.",
+      "Sarımsaklı süzme yoğurtla köz patlıcanı ve tuzu karıştırıp servis tabağına yayın.",
+      "Minik doğranmış etleri tereyağında suyunu salıp çekene kadar kavurun, salça ve baharatları ekleyin.",
+      "Sıcak etleri yoğurtlu patlıcan yatağının üzerine yerleştirip kızdırılmış kırmızı biberli tereyağı gezdirin."
+    ]
+  },
+  {
+    "tarif_adi": "Gaziantep Katmeri",
+    "kategori": "tatlı",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 25,
+    "pisirme_suresi_dk": 10,
+    "zorluk": "orta",
+    "pisirme_yontemi": ["tava", "fırın"],
+    "malzemeler": [
+      { "isim": "baklavalık yufka", "miktar": 6, "birim": "yaprak" },
+      { "isim": "kaymak", "miktar": 200, "birim": "gr" },
+      { "isim": "toz antep fıstığı", "miktar": 1, "birim": "su bardağı" },
+      { "isim": "toz şeker", "miktar": 5, "birim": "yemek kaşığı" },
+      { "isim": "tereyağı", "miktar": 60, "birim": "gr" }
+    ],
+    "yapilis_adimlari": [
+      "3 kat baklavalık yufkayı aralarına eritilmiş tereyağı sürerek üst üste serin.",
+      "Ortasına parça parça kaymak, bol toz Antep fıstığı ve toz şeker serpin.",
+      "Yufkayı zarf şeklinde kare olarak katlayın.",
+      "Az yağlanmış tavada veya 200 derece fırında her iki yüzü altın sarısı çıtır olana kadar pişirip sıcak servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "İzmir Boyozu",
+    "kategori": "kahvaltı",
+    "porsiyon": 6,
+    "hazirlik_suresi_dk": 45,
+    "pisirme_suresi_dk": 25,
+    "zorluk": "zor",
+    "pisirme_yontemi": ["fırın"],
+    "malzemeler": [
+      { "isim": "un", "miktar": 4, "birim": "su bardağı" },
+      { "isim": "su", "miktar": 1.5, "birim": "su bardağı" },
+      { "isim": "tuz", "miktar": 1.5, "birim": "tatlı kaşığı" },
+      { "isim": "tahin", "miktar": 3, "birim": "yemek kaşığı" },
+      { "isim": "sıvı yağ", "miktar": 1, "birim": "su bardağı" }
+    ],
+    "yapilis_adimlari": [
+      "Un, su ve tuzla elastik bir hamur yoğurun, 6 bezeye ayırıp yağlanmış kapta 30 dakika dinlendirin.",
+      "Her bezeyi elinizle incecik açın, üzerine tahin-yağ karışımından sürüp rulo yapın ve kendi etrafında sarın.",
+      "Buzdolabında 20 dakika dinlendirip yağlı kağıt serili tepsiye dizin.",
+      "Önceden ısıtılmış 200 derece fırında kat kat kızarana kadar 25 dakika pişirin, haşlanmış yumurta ile servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "İzmir Kumrusu",
+    "kategori": "kahvaltı",
+    "porsiyon": 2,
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 10,
+    "zorluk": "kolay",
+    "pisirme_yontemi": ["tava", "ocak"],
+    "malzemeler": [
+      { "isim": "kumru ekmeği", "miktar": 2, "birim": "adet" },
+      { "isim": "sucuk", "miktar": 100, "birim": "gr" },
+      { "isim": "salam", "miktar": 60, "birim": "gr" },
+      { "isim": "sosis", "miktar": 2, "birim": "adet" },
+      { "isim": "tulum peyniri veya kaşar", "miktar": 100, "birim": "gr" },
+      { "isim": "domates", "miktar": 1, "birim": "adet" },
+      { "isim": "turşu", "miktar": 3, "birim": "adet" }
+    ],
+    "yapilis_adimlari": [
+      "Sucuk, salam ve sosisleri ince dilimleyip tavada kızartın.",
+      "Peyniri üzerine ekleyip eritin.",
+      "İkiye kesilmiş kumru ekmeğini tavada hafifçe ısıtın, içine karışımı, dilim domates ve turşuyu ekleyip sıcak servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "Karadeniz Hamsi Tava",
+    "kategori": "ana yemek",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 20,
+    "pisirme_suresi_dk": 15,
+    "zorluk": "kolay",
+    "pisirme_yontemi": ["tava", "ocak"],
+    "malzemeler": [
+      { "isim": "taze hamsi", "miktar": 1, "birim": "kg" },
+      { "isim": "mısır unu", "miktar": 1, "birim": "su bardağı" },
+      { "isim": "sıvı yağ", "miktar": 4, "birim": "yemek kaşığı" },
+      { "isim": "tuz", "miktar": 1.5, "birim": "tatlı kaşığı" },
+      { "isim": "limon", "miktar": 1, "birim": "adet" }
+    ],
+    "yapilis_adimlari": [
+      "Hamsilerin kılçıklarını temizleyip yıkayın ve süzgece alıp iyice süzün.",
+      "Tuzla karıştırılmış mısır ununa hamsileri bulayın.",
+      "Yağlanmış geniş tavaya hamsileri kuyrukları merkeze gelecek şekilde daire halinde sıkıca dizin.",
+      "Orta ateşte altı nar gibi kızarınca düz bir kapak yardımıyla ters çevirip diğer yüzünü de kızartın.",
+      "Bol limon ve roka salatasıyla sıcak servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "Antalya Tahinli Piyaz",
+    "kategori": "salata",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 15,
+    "pisirme_suresi_dk": 5,
+    "zorluk": "kolay",
+    "pisirme_yontemi": ["soğuk"],
+    "malzemeler": [
+      { "isim": "haşlanmış kuru fasulye", "miktar": 2.5, "birim": "su bardağı" },
+      { "isim": "tahin", "miktar": 0.5, "birim": "su bardağı" },
+      { "isim": "limon suyu", "miktar": 4, "birim": "yemek kaşığı" },
+      { "isim": "üzüm sirkesi", "miktar": 2, "birim": "yemek kaşığı" },
+      { "isim": "sarımsak", "miktar": 2, "birim": "diş" },
+      { "isim": "haşlanmış yumurta", "miktar": 2, "birim": "adet" },
+      { "isim": "domates", "miktar": 2, "birim": "adet" },
+      { "isim": "kuru soğan", "miktar": 1, "birim": "adet" },
+      { "isim": "maydanoz", "miktar": 0.5, "birim": "demet" }
+    ],
+    "yapilis_adimlari": [
+      "Tahin, limon suyu, sirke, ezilmiş sarımsak, tuz ve 3 yemek kaşığı ılık suyu pürüzsüz olana kadar çırpın.",
+      "Haşlanmış fasulyeleri servis tabağına alın, üzerine piyazlık soğan, doğranmış domates ve maydanoz ekleyin.",
+      "Tahinli tarator sosunu bolca gezdirin, dilimlenmiş haşlanmış yumurta ve zeytinyağı ile servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "Bodrum Çökertme Kebabı",
+    "kategori": "ana yemek",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 25,
+    "pisirme_suresi_dk": 25,
+    "zorluk": "orta",
+    "pisirme_yontemi": ["tava", "ocak"],
+    "malzemeler": [
+      { "isim": "dana bonfile", "miktar": 500, "birim": "gr" },
+      { "isim": "patates", "miktar": 4, "birim": "adet" },
+      { "isim": "yoğurt", "miktar": 1.5, "birim": "su bardağı" },
+      { "isim": "sarımsak", "miktar": 2, "birim": "diş" },
+      { "isim": "domates", "miktar": 2, "birim": "adet" },
+      { "isim": "tereyağı", "miktar": 2, "birim": "yemek kaşığı" },
+      { "isim": "zeytinyağı", "miktar": 3, "birim": "yemek kaşığı" },
+      { "isim": "kekik", "miktar": 1, "birim": "çay kaşığı" }
+    ],
+    "yapilis_adimlari": [
+      "Patatesleri kibrit çöpü inceliğinde doğrayıp nişastasını yıkayın ve kızgın yağda çıtır kızartın.",
+      "Jülyen doğranmış bonfileleri zeytinyağı ve kekikle yüksek ateşte mühürleyip yumuşayana kadar soteleyin.",
+      "Rendelenmiş domatesi tereyağında 5 dakika kaynatıp sos hazırlayın.",
+      "Servis tabağına sırasıyla çıtır patates, sarımsaklı yoğurt, domates sosu ve sıcak etleri dizip servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "Kayseri Yağlaması",
+    "kategori": "ana yemek",
+    "porsiyon": 4,
+    "hazirlik_suresi_dk": 35,
+    "pisirme_suresi_dk": 25,
+    "zorluk": "orta",
+    "pisirme_yontemi": ["tava", "ocak"],
+    "malzemeler": [
+      { "isim": "un", "miktar": 4, "birim": "su bardağı" },
+      { "isim": "ılık süt", "miktar": 1, "birim": "su bardağı" },
+      { "isim": "instant maya", "miktar": 1, "birim": "paket" },
+      { "isim": "dana kıyma", "miktar": 450, "birim": "gr" },
+      { "isim": "kuru soğan", "miktar": 2, "birim": "adet" },
+      { "isim": "domates", "miktar": 3, "birim": "adet" },
+      { "isim": "domates salçası", "miktar": 1, "birim": "yemek kaşığı" },
+      { "isim": "sarımsaklı yoğurt", "miktar": 1, "birim": "kase" }
+    ],
+    "yapilis_adimlari": [
+      "Hamur malzemeleriyle yumuşak bir hamur yoğurup 30 dakika mayalandırın, 8 bezeye bölüp ince şebitler açın ve tavada pişirin.",
+      "Kıymayı soğan, salça, rendelenmiş domates, yarım bardak sıcak su ve baharatlarla sulu kıvamlı kavurun.",
+      "Her şebitin kenarını kıymalı sosun yağına batırıp servis tabağına alın, aralarına kıymalı harç yayarak kat kat dizin.",
+      "Üçgen dilimler halinde kesip sarımsaklı yoğurtla sıcak servis edin."
+    ]
+  },
+  {
+    "tarif_adi": "Kelle Paça Çorbası",
+    "kategori": "çorba",
+    "porsiyon": 6,
+    "hazirlik_suresi_dk": 20,
+    "pisirme_suresi_dk": 60,
+    "zorluk": "orta",
+    "pisirme_yontemi": ["ocak"],
+    "malzemeler": [
+      { "isim": "haşlanmış kuzu kelle veya paça eti", "miktar": 500, "birim": "gr" },
+      { "isim": "et suyu", "miktar": 6, "birim": "su bardağı" },
+      { "isim": "yoğurt", "miktar": 3, "birim": "yemek kaşığı" },
+      { "isim": "un", "miktar": 2, "birim": "yemek kaşığı" },
+      { "isim": "yumurta sarısı", "miktar": 1, "birim": "adet" },
+      { "isim": "sarımsak", "miktar": 4, "birim": "diş" },
+      { "isim": "üzüm sirkesi", "miktar": 3, "birim": "yemek kaşığı" },
+      { "isim": "tereyağı", "miktar": 2, "birim": "yemek kaşığı" },
+      { "isim": "pul biber", "miktar": 1, "birim": "tatlı kaşığı" }
+    ],
+    "yapilis_adimlari": [
+      "Haşlanmış kelle paça etlerini didip et suyuyla tencerede kaynatın.",
+      "Terbiye için yoğurt, un, yumurta sarısı ve yarım limon suyunu çırpın, sıcak et suyundan azar azar ekleyip ılıştırın.",
+      "Terbiyeyi tencereye yavaşça döküp 10 dakika kısık ateşte pişirin.",
+      "Ezilmiş sarımsaklı sirke ve tereyağlı pul biber sosuyla sıcak servis edin."
+    ]
+  }
+]

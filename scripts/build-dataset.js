@@ -3,6 +3,7 @@ const path = require('path');
 
 const RAW_JSON_PATH = path.join(__dirname, '..', 'data', 'raw', 'recipes_groq_cleaned.json');
 const RAW_CSV_PATH = path.join(__dirname, '..', 'data', 'raw', 'mertbozkurt_datav2.csv');
+const KLASIKLER_PATH = path.join(__dirname, '..', 'data', 'klasikler.json');
 const OUT_JSON_PATH = path.join(__dirname, '..', 'data', 'tarifler.json');
 const OUT_META_PATH = path.join(__dirname, '..', 'data', 'meta.json');
 
@@ -283,8 +284,11 @@ function splitSteps(text) {
 }
 
 function main() {
-  console.log('1) Yapılandırılmış JSON veri seti yükleniyor...');
-  const rawJson = JSON.parse(fs.readFileSync(RAW_JSON_PATH, 'utf8'));
+  console.log('1) Klasikler + Yapılandırılmış JSON veri seti yükleniyor...');
+  const klasikler = fs.existsSync(KLASIKLER_PATH)
+    ? JSON.parse(fs.readFileSync(KLASIKLER_PATH, 'utf8'))
+    : [];
+  const rawJson = [...klasikler, ...JSON.parse(fs.readFileSync(RAW_JSON_PATH, 'utf8'))];
 
   const seenSlugs = new Set();
   const recipes = [];

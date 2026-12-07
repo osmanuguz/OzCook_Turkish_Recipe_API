@@ -1,30 +1,30 @@
 {
   "apiAdi": "OzCook Türkçe Tarif API",
   "versiyon": "1.0.0",
-  "toplamTarif": 3334,
-  "guncellenmeTarihi": "2026-12-07T20:44:35.042Z",
+  "toplamTarif": 3348,
+  "guncellenmeTarihi": "2026-12-07T20:51:09.203Z",
   "kategoriler": {
-    "Kahvaltılık": 294,
-    "Tatlı": 839,
-    "Çorba": 296,
-    "Ana Yemek": 1103,
+    "Kahvaltılık": 296,
+    "Tatlı": 841,
+    "Çorba": 297,
+    "Ana Yemek": 1111,
     "Atıştırmalık": 247,
     "Pilav & Makarna": 40,
     "Turşu & Sos": 17,
     "Hamur İşi": 125,
-    "Salata & Meze": 337,
+    "Salata & Meze": 338,
     "İçecek": 36
   },
   "pisirilisSekilleri": {
-    "Fırın": 1414,
-    "Ocak": 931,
-    "Tava": 677,
-    "Soğuk": 246,
+    "Fırın": 1420,
+    "Ocak": 932,
+    "Tava": 683,
+    "Soğuk": 247,
     "Izgara": 66
   },
   "zorluklar": {
-    "Orta": 2252,
-    "Kolay": 1065,
-    "Zor": 17
+    "Orta": 2260,
+    "Kolay": 1070,
+    "Zor": 18
   }
 }

@@ -5,6 +5,7 @@ const helmet = require('helmet');
 const fs = require('fs');
 const path = require('path');
 const { normalizeTr, buildSearchIndex, filterRecipes, matchByIngredients } = require('./search');
+const { generateTurkishRecipeWithAI } = require('./ai-fallback');
 
 const app = express();
 const PORT = process.env.PORT || 3050;
@@ -124,12 +125,33 @@ app.get('/api/v1/tarifler/malzemeyle-ara', (req, res) => {
   });
 });
 
-// 6. Search, filter & paginate recipes
-app.get('/api/v1/tarifler', (req, res) => {
+// 6. Search, filter & paginate recipes (with self-growing Hybrid AI Fallback!)
+app.get('/api/v1/tarifler', async (req, res) => {
   const sayfa = Math.max(Number(req.query.sayfa) || 1, 1);
   const limit = Math.min(Math.max(Number(req.query.limit) || 20, 1), 100);
 
-  const filtered = filterRecipes(indexed, req.query);
+  let filtered = filterRecipes(indexed, req.query);
+  let aiUretildi = false;
+
+  // If searched recipe doesn't exist in DB yet, generate via Gemini & cache permanently!
+  const qText = String(req.query.q || '').trim();
+  if (filtered.length === 0 && qText.length >= 3 && req.query.aiFallback !== 'false') {
+    const aiTarif = await generateTurkishRecipeWithAI(qText, normalizeTr);
+    if (aiTarif) {
+      recipes.unshift(aiTarif);
+      rebuildIndex();
+      try {
+        const existing = fs.existsSync(CUSTOM_DATA_PATH)
+          ? JSON.parse(fs.readFileSync(CUSTOM_DATA_PATH, 'utf8'))
+          : [];
+        existing.unshift(aiTarif);
+        fs.writeFileSync(CUSTOM_DATA_PATH, JSON.stringify(existing, null, 2), 'utf8');
+      } catch (_) {}
+      filtered = [aiTarif];
+      aiUretildi = true;
+    }
+  }
+
   const toplam = filtered.length;
   const toplamSayfa = Math.max(Math.ceil(toplam / limit), 1);
   const start = (sayfa - 1) * limit;
@@ -140,6 +162,7 @@ app.get('/api/v1/tarifler', (req, res) => {
     sayfa,
     limit,
     toplamSayfa,
+    aiUretildi,
     tarifler: items,
   });
 });
